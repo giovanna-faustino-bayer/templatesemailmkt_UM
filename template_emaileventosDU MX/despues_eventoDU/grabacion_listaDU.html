@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="color-scheme" content="light dark">
+    <meta name="supported-color-schemes" content="light dark">
+    <title>Reminder | Template 004</title>
+
+    <meta name="x-preheader" content="{{Params.PreheaderText}}">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root { color-scheme: light dark; supported-color-schemes: light dark; }
+
+        /* Reset básico */
+        body, table, td, a { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
+        table, td { mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+        img { -ms-interpolation-mode: bicubic; border: 0; height: auto; line-height: 100%; outline: none; text-decoration: none; display: block; }
+        body { height: 100% !important; margin: 0 !important; padding: 0 !important; width: 100% !important; font-family: 'Roboto', Arial, sans-serif; background-color: #121521; }
+        a { text-decoration: none; }
+
+        .wrapper { width: 600px; max-width: 600px; }
+        .btn-bg { background-color: #2B3990; background-image: linear-gradient(90deg, #2B3990 0%, #662D91 100%); border-radius: 8px; }
+
+        /* FIX PARA DARK MODE: Força a preservação das cores originais */
+        @media (prefers-color-scheme: dark) {
+            .body-bg { background-color: #121521 !important; }
+            .purple-section { background-color: #26225e !important; }
+            .text-white { color: #ffffff !important; }
+            .text-muted { color: #b0b3d6 !important; }
+            .footer-bg { background-color: #121521 !important; }
+        }
+
+        /* Suporte Gmail Dark Mode */
+        [data-ogsc] .body-bg { background-color: #121521 !important; }
+        [data-ogsc] .purple-section { background-color: #26225e !important; }
+
+        @media screen and (max-width: 600px) {
+            .wrapper { width: 100% !important; max-width: 100% !important; }
+            .mobile-padding { padding: 20px !important; }
+            .stack-column { display: block !important; width: 100% !important; max-width: 100% !important; }
+            
+            /* Imagem com 250px centralizada no mobile */
+            .mobile-img-250 { width: 250px !important; margin: 0 auto 20px auto !important; }
+            
+            /* Bloco roxo (Detalhes) */
+            .col-left { 
+                padding-right: 0 !important; border-right: none !important; 
+                border-bottom: 1px solid #ffffff !important; padding-bottom: 25px !important; 
+                margin-bottom: 20px !important; 
+            }
+            .col-right { border-left: none !important; padding-left: 0 !important; padding-top: 5px !important; }
+
+            /* Footer Mobile: Imagem colada na direita */
+            .footer-container-cell { padding-right: 0 !important; } 
+            .footer-col-left { display: table-cell !important; width: 45% !important; padding-right: 10px !important; padding-left: 20px !important; }
+            .footer-col-right { display: table-cell !important; width: 55% !important; vertical-align: bottom !important; }
+            
+            .img-desktop { display: none !important; }
+            .img-mobile { display: block !important; width: 100% !important; height: auto !important; margin: 0 0 0 auto !important; }
+            .hide-mobile { display: none !important; }
+        }
+    </style>
+</head>
+<body class="body-bg" style="margin:0; padding:0; background-color:#121521;">
+    
+    <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" class="body-bg" style="background-color:#121521;">
+        <tr>
+            <td align="center" style="padding-top:20px;">
+
+                <table role="presentation" class="wrapper" border="0" cellpadding="0" cellspacing="0" width="600" style="background-color:#121521;">
+                    <tr>
+                        <td class="mobile-padding" style="padding: 10px 20px;">
+                            <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%">
+                                <tr>
+                                    <td align="center" valign="middle">
+                                        <img src="C:\Users\GPOOC\Downloads\template_emaileventosUM (2)\docuniverse_bayerlogo.png" alt="Universo Médico" width="250">
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+
+                <table role="presentation" class="wrapper" border="0" cellpadding="0" cellspacing="0" width="600">
+                    <tr>
+                        <td class="mobile-padding" style="padding: 20px 20px 40px 20px;">
+                            <table role="presentation" class="stack-column" border="0" cellpadding="0" cellspacing="0" width="250" align="left" style="display:inline-table; width:250px;">
+                                <tr>
+                                    <td align="center">
+                                        <img src="{{Params.EventImageURL}}" alt="{{Params.EventName}}" class="mobile-img-250" width="250" style="width:250px; max-width:250px; border-radius:8px;">
+                                    </td>
+                                </tr>
+                            </table>
+                            <table role="presentation" class="hide-mobile" border="0" cellpadding="0" cellspacing="0" width="20" align="left"><tr><td>&nbsp;</td></tr></table>
+                            <table role="presentation" class="stack-column" border="0" cellpadding="0" cellspacing="0" width="290" align="left" style="display:inline-table; width:290px;">
+                                <tr>
+                                    <td align="left">
+                                        <h1 class="text-white" style="font-family:'Roboto', Arial, sans-serif; color:#ffffff; font-size:20px; font-weight:bold; margin:0 0 15px 0; line-height:1.3;">
+                                            ¡La grabación del evento ya está disponible en DocUniverse!
+                                        </h1>
+                                        <p class="text-muted" style="font-family:'Roboto', Arial, sans-serif; color:#d1d5db; font-size:14px; margin:0 0 25px 0; line-height:1.5;">
+                                            Reviva momentos importantes, recuerde detalles y comparta sus ideas.
+                                        </p>
+                                        <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%">
+                                            <tr>
+                                                <td align="center" class="btn-bg" style="border-radius:8px;">
+                                                    <a href="{{Params.CTALink}}" target="_blank" style="font-family:'Roboto', Arial, sans-serif; font-size:11px; color:#ffffff; text-decoration:none; padding:14px 20px; display:inline-block; font-weight:bold; text-transform:uppercase;">
+                                                        VER LA GRABACIÓN
+                                                    </a>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+
+                <table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0" class="purple-section" style="background-color:#26225e;">
+                    <tr>
+                        <td align="center">
+                            <table role="presentation" class="wrapper" border="0" cellpadding="0" cellspacing="0" width="600">
+                                <tr>
+                                    <td class="mobile-padding" style="padding:40px 20px;">
+                                        <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%">
+                                            <tr>
+                                                <td class="col-left stack-column" width="310" valign="top" style="padding-right:20px; border-right:1px solid #4a4682;">
+                                                    <p class="text-white" style="color:#ffffff; font-size:14px; margin:0 0 10px 0; font-weight:bold;">Detalles del evento</p>
+                                                    <h2 class="text-white" style="color:#ffffff; font-size:22px; margin:0 0 10px 0; line-height:1.3;">{{Params.EventName | truncate: 60}}</h2>
+                                                    <p class="text-muted" style="color:#b0b3d6; font-size:14px; margin:0 0 15px 0; line-height:1.5;">
+                                                        {{Params.EventDescription | truncate: 118}}
+                                                    </p>
+                                                    <a href="{{Params.EventMoreURL}}" target="_blank" style="color:#00bcd4; font-size:14px; text-decoration:underline;">Saber más</a>
+                                                </td>
+                                                <td class="col-right stack-column" width="230" valign="middle" style="padding-left:20px;">
+                                                    <p class="text-white" style="color:#ffffff; font-size:14px; margin-bottom:15px;">📅 Fecha: <strong>{{Params.EventDate}}</strong></p>
+                                                    <p class="text-white" style="color:#ffffff; font-size:14px;">🕒 Hora: <strong>{{Params.EventTime}}</strong></p>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+
+                <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" class="footer-bg" style="background-color:#121521;">
+    <tr>
+        <td align="center">
+            <table role="presentation" class="wrapper" border="0" cellpadding="0" cellspacing="0" width="600">
+                <tr>
+                    <td style="padding:40px 0 0 0;">
+                        <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%">
+                            <tr>
+                                <td class="footer-col-left stack-column" align="left" valign="top" width="240" style="padding-left:20px; padding-right:10px; padding-bottom:40px; text-align:left;">
+                                    
+                                    <img src="C:\Users\GPOOC\Downloads\template_emaileventosUM (2)\logodocuniverse.png" alt="DocUniverse" width="100" style="display:block; margin:0 0 25px 0;">
+                                    
+                                    <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%">
+                                        <tr><td align="left" style="padding:6px 0; text-align:left;"><a href="https://www.docuniverse.mx/politica-de-privacidad" class="text-white" style="color:#ffffff; font-size:10px; text-decoration:underline;">Aviso de privacidad</a></td></tr>
+                                        <tr><td align="left" style="padding:6px 0; text-align:left;"><a href="https://www.docuniverse.mx/condiciones-de-uso" class="text-white" style="color:#ffffff; font-size:10px; text-decoration:underline;">Condiciones de uso</a></td></tr>
+                                        <tr><td align="left" style="padding:6px 0; text-align:left;"><a href="https://www.docuniverse.mx/imprint" class="text-white" style="color:#ffffff; font-size:10px; text-decoration:underline;">Imprint</a></td></tr>
+                                    </table>
+                                    
+                                    <p style="color:#888888; font-size:10px; margin:10px 0 0; text-align:left;">© {{Params.Year}} Bayer AG</p>
+                                </td>
+                                
+                                <td class="footer-col-right stack-column" align="right" valign="bottom" width="360" style="padding:0;">
+                                    <img src="C:\Users\GPOOC\Downloads\template_emaileventosUM (2)\Group 1171275543.png" alt="" class="img-desktop" width="100%" style="max-width:100%; display:block; margin:0 0 0 auto; border:none; line-height:100%;">
+                                    <img src="C:\Users\GPOOC\Downloads\template_emaileventosUM (2)\medmob.png" alt="" class="img-mobile" width="100%" style="display:none; max-width:100%; margin:0 0 0 auto; border:none; line-height:100%;">
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+</table>
+</body>
+</html>
